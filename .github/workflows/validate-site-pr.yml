@@ -33,3 +33,9 @@ jobs:
 
       - name: Test navigation
         run: npm run test:nav
+
+      - name: Test home purchase options
+        run: npm run test:home-purchase
+
+      - name: Test app availability
+        run: npm run test:app-availability

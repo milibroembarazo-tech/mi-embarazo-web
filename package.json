@@ -5,6 +5,8 @@
   "scripts": {
     "validate": "node scripts/validate-site.mjs",
     "test:nav": "node scripts/test-nav.mjs",
+    "test:home-purchase": "node scripts/test-home-purchase-options.mjs",
+    "test:app-availability": "node scripts/test-app-availability.mjs",
     "test:validate": "node scripts/test-validate-site.mjs"
   }
 }

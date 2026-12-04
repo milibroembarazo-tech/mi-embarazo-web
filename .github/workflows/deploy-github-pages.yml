@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - site/**
+      - scripts/**
+      - package.json
       - .github/workflows/deploy-github-pages.yml
   workflow_dispatch:
 
@@ -33,8 +35,17 @@ jobs:
       - name: Validate site
         run: npm run validate
 
+      - name: Test validator
+        run: npm run test:validate
+
       - name: Test navigation
         run: npm run test:nav
+
+      - name: Test home purchase options
+        run: npm run test:home-purchase
+
+      - name: Test app availability
+        run: npm run test:app-availability
 
   deploy:
     needs: validate

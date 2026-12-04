@@ -84,6 +84,7 @@
       <div class="nav-links">
         <a href="./diario-embarazo/">Diario</a>
         <a href="./libro-embarazo/">Libro</a>
+        <a href="#comprar">Comprar</a>
         <a href="./regalo-embarazo/">Regalo</a>
         <a class="lang-link" href="./ca/" hreflang="ca">CA</a>
         <a class="button" href="#beta">Quiero inmortalizar mi vivencia</a>
@@ -106,11 +107,42 @@
         <h1>Escribe lo que <span>sientes</span>, guarda cómo lo vives y conviértelo en un <span>recuerdo</span> para toda la vida.</h1>
         <p class="hero-copy">Un espacio para escribir lo que sientes, guardar fotos importantes y preparar un libro que conserve esta etapa para siempre.</p>
         <div class="hero-actions">
-          <a class="button" href="#beta">Quiero inmortalizar mi vivencia</a>
           <div class="hero-checkout-action">
-            <p id="gift-test-notice">Compra de prueba: no se realizará ningún cargo real.</p>
-            <a class="button secondary" href="https://mi-embarazo-7d5d6.web.app/gift/?lang=es" aria-describedby="gift-test-notice">Regalar el libro</a>
+            <p id="hero-shipping-notice">El vale es para un libro impreso en A4. El envío se paga aparte al pedir el libro en la app.</p>
+            <div class="hero-purchase-buttons">
+              <div class="hero-purchase-option">
+                <p id="hero-self-test-notice">Compra de prueba: no se realizará ningún cargo real.</p>
+                <a class="button" href="https://mi-embarazo-7d5d6.web.app/gift/?lang=es" aria-describedby="hero-shipping-notice hero-self-test-notice">Comprar un vale para mí</a>
+              </div>
+              <div class="hero-purchase-option">
+                <p id="hero-gift-test-notice">Compra de prueba: no se realizará ningún cargo real.</p>
+                <a class="button secondary" href="https://mi-embarazo-7d5d6.web.app/gift/?lang=es" aria-describedby="hero-shipping-notice hero-gift-test-notice">Regalar un vale para el libro</a>
+              </div>
+            </div>
           </div>
+          <a class="hero-beta-link" href="#beta">Quiero inmortalizar mi vivencia</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="app-availability" class="section alt app-availability" aria-labelledby="app-availability-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Disponibilidad de la app</p>
+            <h2 id="app-availability-title">Próximamente en App Store y Google Play.</h2>
+          </div>
+          <p class="lead">La app estará disponible para iOS y Android cuando se publiquen las fichas oficiales.</p>
+        </div>
+        <div class="grid two">
+          <article class="availability-card">
+            <h3>iOS · App Store</h3>
+            <p class="availability-status">Próximamente</p>
+          </article>
+          <article class="availability-card">
+            <h3>Android · Google Play</h3>
+            <p class="availability-status">Próximamente</p>
+          </article>
         </div>
       </div>
     </section>
@@ -255,20 +287,34 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">Regala Mi Embarazo</p>
-          <h2>Un recuerdo que acompaña a la madre y conserva su historia.</h2>
-          <p class="lead">Compra un vale online y recibe un código para canjear en la app. El libro se pide cuando la historia esté preparada.</p>
-          <p>Compra de prueba: no se realizará ningún cargo real.</p>
-          <div class="hero-actions">
-            <a class="button" href="https://mi-embarazo-7d5d6.web.app/gift/?lang=es">Regalar el libro</a>
+    <section id="comprar" class="section">
+      <div class="wrap">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Compra el libro</p>
+            <h2>Elige para quién es el recuerdo.</h2>
+          </div>
+          <div>
+            <p id="purchase-shipping-notice" class="lead">Compra un vale para un libro impreso en formato A4. El envío se paga aparte al pedir el libro en la app.</p>
           </div>
         </div>
-        <div class="quote-panel">
-          <img class="section-art-inline" src="./assets/brand/sticker-gift.png" alt="" aria-hidden="true" loading="lazy">
-          <p class="quote">“No es otro objeto para preparar la llegada. Es una forma de guardar lo que se suele perder.”</p>
+        <div class="grid two">
+          <article id="para-mi" class="choice-card">
+            <img class="asset-sticker card-sticker" src="./assets/brand/sticker-open-book.png" alt="" aria-hidden="true" loading="lazy">
+            <p class="choice-kicker">Tu propia historia</p>
+            <h3>Es para mí</h3>
+            <p>Compra un vale para ti y recibe un código para canjear en la app y preparar tu libro.</p>
+            <p id="purchase-self-test-notice">Compra de prueba: no se realizará ningún cargo real.</p>
+            <a class="button" href="https://mi-embarazo-7d5d6.web.app/gift/?lang=es" aria-describedby="purchase-shipping-notice purchase-self-test-notice">Comprar un vale para mí</a>
+          </article>
+          <article id="para-regalar" class="choice-card gift-choice">
+            <img class="asset-sticker card-sticker" src="./assets/brand/sticker-gift.png" alt="" aria-hidden="true" loading="lazy">
+            <p class="choice-kicker">Un regalo para su historia</p>
+            <h3>Es un regalo</h3>
+            <p>Compra un vale para regalar y comparte el código con quien lo recibirá para que pueda canjearlo en la app.</p>
+            <p id="purchase-gift-test-notice">Compra de prueba: no se realizará ningún cargo real.</p>
+            <a class="button" href="https://mi-embarazo-7d5d6.web.app/gift/?lang=es" aria-describedby="purchase-shipping-notice purchase-gift-test-notice">Regalar un vale para el libro</a>
+          </article>
         </div>
       </div>
     </section>
