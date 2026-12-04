@@ -331,6 +331,32 @@ h3,
   margin: 0;
 }
 
+.hero-purchase-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-purchase-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hero-purchase-option p {
+  margin: 0;
+}
+
+.hero-beta-link {
+  display: inline-flex;
+  flex-basis: 100%;
+  align-items: center;
+  min-height: 44px;
+  color: var(--sage-dark);
+  font-weight: 700;
+}
+
 .proof-row {
   display: flex;
   flex-wrap: wrap;
@@ -542,6 +568,25 @@ h3,
 .card p {
   margin: 12px 0 0;
   color: var(--muted);
+}
+
+.availability-card {
+  min-height: 150px;
+  border: 1px solid rgba(201, 169, 131, 0.38);
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 249, 240, 0.96), rgba(248, 242, 232, 0.82));
+  padding: 26px;
+  box-shadow: 0 18px 42px rgba(110, 90, 76, 0.08);
+}
+
+.availability-card h3 {
+  margin: 0;
+}
+
+.availability-status {
+  margin: 16px 0 0;
+  color: var(--sage-dark);
+  font-weight: 800;
 }
 
 .choice-card {

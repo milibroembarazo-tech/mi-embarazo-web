@@ -61,5 +61,6 @@ El correo `contacto@miembarazo.app` reenvía a Gmail. Las respuestas enviadas de
 - Verificar el dominio en Search Console después del cambio de DNS.
 - Validar textos legales antes de campañas con captación o pagos.
 - Completar y revisar la política de privacidad de la app antes de publicar las URLs de soporte/OAuth: proveedores y regiones, IA, conservación/borrado, transferencias y datos que puedan revelar salud.
+- Estado temporal de disponibilidad: la home y las páginas de soporte muestran «Próximamente» / «Properament» para iOS (App Store) y Android (Google Play). Mantenerlo sin enlaces hasta que existan y se verifiquen las fichas públicas oficiales; entonces sustituir el aviso por sus URLs oficiales.
 - El canonical, sitemap, robots y `site/CNAME` ya apuntan al dominio previsto; completar DNS y activar el dominio en GitHub Pages después de revisar el PR.
 - URLs previstas para Apple/Google: soporte `https://miembarazo.app/soporte-app/`; privacidad `https://miembarazo.app/privacidad-app/`; portada OAuth `https://miembarazo.app/`. No configurar Apple/Google hasta que el DNS esté activo y la política se valide.
